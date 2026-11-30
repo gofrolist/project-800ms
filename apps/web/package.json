@@ -9,17 +9,17 @@
     "preview": "vite preview --host"
   },
   "dependencies": {
-    "@livekit/components-react": "^2.9.25",
+    "@livekit/components-react": "^2.9.26",
     "@livekit/components-styles": "^1.1.4",
-    "livekit-client": "^2.24.1",
+    "livekit-client": "^2.25.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "typescript": "^6.0.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   }
 }
