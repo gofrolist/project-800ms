@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "FastAPI control plane for the project-800ms voice assistant"
 requires-python = "==3.14.*"
 dependencies = [
-    "fastapi==0.167.0",
-    "uvicorn[standard]==0.56.0",
+    "fastapi==0.168.3",
+    "uvicorn[standard]==0.58.0",
     "pydantic-settings==2.16.4",
     "livekit-api==1.2.2",
     # Per-tenant rate limiting. See Phase 1 PRD — key_func resolves to
@@ -24,7 +24,7 @@ dependencies = [
     "python-ulid==3.2.1",
     # Prometheus instrumentation — request counters + latency histograms
     # exposed at /metrics. See apps/api/observability.py.
-    "prometheus-client==0.26.0",
+    "prometheus-client==0.27.0",
 ]
 
 [dependency-groups]
